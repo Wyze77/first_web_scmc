@@ -124,8 +124,8 @@ function renderClubs() {
             <div class="p-6 space-y-4">
                 <div class="flex items-center justify-between">
                     <span class="badge badge-${club.category.toLowerCase()}">${
-        club.category
-      }</span>
+                      club.category
+                    }</span>
                     <div class="flex items-center gap-1 text-text-secondary text-sm">
                         <i data-lucide="users" class="w-4 h-4"></i>
                         <span>${club.members} members</span>
@@ -148,7 +148,7 @@ function renderClubs() {
                 </div>
             </div>
         </div>
-    `
+    `,
     )
     .join("");
 
@@ -188,8 +188,8 @@ function viewDetails(id) {
     { length: 8 },
     (_, i) =>
       `<div class="w-10 h-10 rounded-full bg-secondary border-2 border-white flex items-center justify-center text-white text-sm">${String.fromCharCode(
-        65 + i
-      )}</div>`
+        65 + i,
+      )}</div>`,
   ).join("");
 
   const content = `
@@ -202,8 +202,8 @@ function viewDetails(id) {
             
             <div class="flex items-center gap-4 flex-wrap">
                 <span class="badge badge-${club.category.toLowerCase()}">${
-    club.category
-  }</span>
+                  club.category
+                }</span>
                 <div class="flex items-center gap-2 text-text-secondary">
                     <i data-lucide="users" class="w-5 h-5"></i>
                     <span>${club.members} members</span>

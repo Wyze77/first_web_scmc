@@ -117,8 +117,8 @@ function renderEvents() {
                           event.title
                         }</h3>
                         <span class="badge badge-${event.category.toLowerCase()}">${
-        event.category
-      }</span>
+                          event.category
+                        }</span>
                     </div>
                     
                     <p class="text-text-secondary">${event.description}</p>
@@ -153,8 +153,8 @@ function renderEvents() {
                         <button onclick="registerEvent(${
                           event.id
                         })" class="btn btn-primary btn-sm flex-1" ${
-        isFull ? "disabled" : ""
-      }>
+                          isFull ? "disabled" : ""
+                        }>
                             ${isFull ? "Full" : "Register"}
                         </button>
                         <button onclick="viewDetails(${
@@ -208,8 +208,8 @@ function viewDetails(id) {
   const content = `
         <div class="space-y-4">
             <span class="badge badge-${event.category.toLowerCase()}">${
-    event.category
-  }</span>
+              event.category
+            }</span>
             
             <div class="space-y-3 text-text-primary">
                 <div class="flex items-center gap-2">
@@ -223,8 +223,8 @@ function viewDetails(id) {
                 <div class="flex items-center gap-2">
                     <i data-lucide="users" class="w-5 h-5 text-nav-primary"></i>
                     <span>${event.registered} / ${
-    event.capacity
-  } registered</span>
+                      event.capacity
+                    } registered</span>
                 </div>
             </div>
             
@@ -236,8 +236,8 @@ function viewDetails(id) {
                 <button onclick="registerEvent(${
                   event.id
                 }); closeModal();" class="btn btn-primary w-full" ${
-    isFull ? "disabled" : ""
-  }>
+                  isFull ? "disabled" : ""
+                }>
                     ${isFull ? "Event Full" : "Register Now"}
                 </button>
             </div>

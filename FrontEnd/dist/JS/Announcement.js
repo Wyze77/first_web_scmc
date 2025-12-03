@@ -90,8 +90,8 @@ function renderAnnouncements() {
                           announcement.title
                         }</h3>
                         <span class="badge badge-${announcement.category.toLowerCase()}">${
-        announcement.category
-      }</span>
+                          announcement.category
+                        }</span>
                     </div>
                     <p class="text-text-secondary mb-2">${
                       announcement.description
@@ -116,7 +116,7 @@ function renderAnnouncements() {
                 </div>
             </div>
         </div>
-    `
+    `,
     )
     .join("");
 
@@ -157,8 +157,8 @@ function viewDetails(id) {
         <div class="space-y-4">
             <div class="flex items-center gap-2 flex-wrap">
                 <span class="badge badge-${announcement.category.toLowerCase()}">${
-    announcement.category
-  }</span>
+                  announcement.category
+                }</span>
                 <span class="text-text-secondary text-sm">${
                   announcement.date
                 }</span>
